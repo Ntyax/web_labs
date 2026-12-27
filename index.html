@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landie</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page">
+
+  <header class="header">
+    <div class="container header__container">
+      <a href="#" class="logo">Landie</a>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+      <label for="menu-toggle" class="burger" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav">
+        <ul class="nav__list">
+          <li><a href="#" class="nav__link">Home</a></li>
+          <li><a href="#" class="nav__link">About</a></li>
+          <li><a href="#" class="nav__link">Pricing</a></li>
+        </ul>
+
+        <ul class="nav__list nav__list--actions">
+          <li><a href="#" class="button button--dark button--nav">Learn more</a></li>
+          <li><a href="#" class="button button--yellow button--nav">Buy Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero__container container">
+        <div class="hero__content">
+          <h1 class="title hero__title">Introduce Your Product Quickly &amp; Effectively</h1>
+          <p class="lead">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus</p>
+          <p class="lead">mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.</p>
+
+          <ul class="feature-list hero__features">
+            <li class="feature">
+              <img class="feature__icon" src="images/icon.png" width="36" height="36" alt="">
+              <h3 class="feature__title">Title Goes Here</h3>
+              <p class="feature__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            </li>
+            <li class="feature">
+              <img class="feature__icon" src="images/icon.png" width="36" height="36" alt="">
+              <h3 class="feature__title">Title Goes Here</h3>
+              <p class="feature__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <img class="hero__image" src="images/1.png" width="1098" height="844" alt="Tablet showing the UIX website">
+    </section>
+
+    <section class="about" id="about">
+      <div class="about__container container">
+        <div class="about__content">
+          <h2 class="title about__title">Light, Fast &amp; Powerful</h2>
+          <p class="lead">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus</p>
+          <p class="lead">mus. Donec quam felis, ultricies nec, pellentesque eu, pretium quis, sem. Nulla consequat massa quis enim.</p>
+
+          <ul class="feature-list about__features">
+            <li class="feature">
+              <img class="feature__icon" src="images/icon.png" width="36" height="36" alt="">
+              <h3 class="feature__title">Title Goes Here</h3>
+              <p class="feature__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            </li>
+            <li class="feature">
+              <img class="feature__icon" src="images/icon.png" width="36" height="36" alt="">
+              <h3 class="feature__title">Title Goes Here</h3>
+              <p class="feature__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            </li>
+          </ul>
+        </div>
+
+        <img class="about__image" src="images/illustration_login.png" width="540" height="525" alt="Woman standing next to a phone with a login form">
+      </div>
+    </section>
+
+    <section class="pricing" id="pricing">
+      <div class="pricing__container container">
+        <h2 class="title pricing__title">A Price To Suit Everyone</h2>
+        <p class="lead pricing__lead">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor. Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus</p>
+
+        <ul class="pricing__list">
+          <li class="plan">
+            <p class="plan__price">FREE</p>
+            <h3 class="plan__title">UI Kit Demo</h3>
+            <p class="plan__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            <p class="plan__text">Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes,</p>
+            <a class="button button--dark button--plan plan__button" href="#">Purchase Now</a>
+          </li>
+          <li class="plan">
+            <p class="plan__price">$40</p>
+            <h3 class="plan__title">Design Kit</h3>
+            <p class="plan__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            <p class="plan__text">Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes,</p>
+            <a class="button button--dark button--plan plan__button" href="#">Purchase Design Kit</a>
+          </li>
+          <li class="plan">
+            <p class="plan__price">$75</p>
+            <h3 class="plan__title">Design &amp; Code Package</h3>
+            <p class="plan__text">Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Aenean commodo ligula eget dolor.</p>
+            <p class="plan__text">Aenean massa. Cum sociis natoque penatibus et magnis dis parturient montes,</p>
+            <a class="button button--dark button--plan plan__button" href="#">Purchase Package</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__top">
+        <p class="footer__copyright">&copy;2020 LPNU</p>
+        <a class="logo footer__logo" href="#home">Landie</a>
+      </div>
+
+      <div class="footer__bottom">
+        <a class="button button--dark button--edition" href="#">IoT edition</a>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <ul class="footer__list">
+            <li class="footer__item"><a class="footer__link" href="#home">Home</a></li>
+            <li class="footer__item"><a class="footer__link" href="#about">About</a></li>
+            <li class="footer__item"><a class="footer__link" href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <ul class="social">
+          <li class="social__item"><a class="social__link" href="#" aria-label="Facebook"><img class="social__icon" src="images/icon_f.png" width="16" height="17" alt=""></a></li>
+          <li class="social__item"><a class="social__link" href="#" aria-label="LinkedIn"><img class="social__icon" src="images/icon_in.png" width="16" height="17" alt=""></a></li>
+          <li class="social__item"><a class="social__link" href="#" aria-label="Twitter"><img class="social__icon" src="images/icon_tw.png" width="16" height="17" alt=""></a></li>
+          <li class="social__item"><a class="social__link" href="#" aria-label="YouTube"><img class="social__icon" src="images/icon_y.png" width="16" height="17" alt=""></a></li>
+          <li class="social__item"><a class="social__link" href="#" aria-label="Instagram"><img class="social__icon" src="images/icon_inst.png" width="16" height="17" alt=""></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

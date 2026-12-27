@@ -1,0 +1,39 @@
+
+:root {
+  --color-heading: #091133;
+  --color-lead: #6f7cb2;
+  --color-text: #5d6970;
+  --color-link: #6673a5;
+  --color-brand: #37447e;
+  --color-dark: #111b47;
+  --color-accent: #ffd166;
+  --color-footer-bg: #e7ecff;
+  --color-footer-line: #d6dbe4;
+  --color-footer-text: #939ea4;
+  --color-footer-link: #929ecc;
+  --color-white: #ffffff;
+
+  --container-width: 1110px;
+}
+
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/roboto-latin-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../fonts/roboto-latin-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/roboto-latin-700-normal.woff2") format("woff2");
+}
