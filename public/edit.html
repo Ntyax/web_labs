@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="edit">
+
+  <nav>
+    <div class="nav-left">
+      <span class="logo">My Bank</span>
+      <div class="nav-tabs">
+        <a href="index.html">My Banks</a>
+        <a href="create.html">Create Bank</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="form-page">
+    <h1>Edit bank</h1>
+    <!-- novalidate: браузер не показує свої підказки, помилки покаже наше модальне вікно -->
+    <form id="bankForm" novalidate>
+      <label>Name
+        <input type="text" id="fName" placeholder="Text..."
+               required minlength="2" maxlength="50"
+               pattern="[A-Za-zА-Яа-яІіЇїЄєҐґ0-9 .'\-]+"
+               title="Only letters, digits and spaces">
+      </label>
+      <label>Number of clients
+        <input type="number" id="fClients" required min="1" step="1" placeholder="1 or more">
+      </label>
+      <label>Number of issued loans
+        <input type="number" id="fLoans" required min="1" step="1" placeholder="1 or more">
+      </label>
+      <button type="submit" class="btn-blue submit-btn">Edit</button>
+    </form>
+  </div>
+
+  <!-- Модальне вікно -->
+  <div class="modal-bg hidden" id="modal">
+    <div class="modal" id="modalBox">
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+      <button class="btn-blue" id="modalClose">OK</button>
+    </div>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
