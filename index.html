@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bank App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-left">
+      <span class="logo">My Bank</span>
+      <div class="nav-tabs">
+        <a id="navView" class="active">My Banks</a>
+        <a id="navCreate">Create Bank</a>
+      </div>
+    </div>
+    
+    <div class="search" id="searchBox">
+      <input type="text" id="searchInput" placeholder="Type something...">
+      <button class="btn-search" id="searchBtn">Search</button>
+      <button class="btn-clear" id="clearBtn">Clear</button>
+    </div>
+  </nav>
+
+  <div class="layout" id="pageView">
+    <aside>
+      <h2>Manage banks</h2>
+      <div class="sort-control">
+        <span>Sort by the most clients</span>
+        <label class="switch">
+          <input type="checkbox" id="sortToggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <hr>
+      <p class="count-title">Count total issued loans:</p>
+      <button class="btn-blue" id="countBtn">Count</button>
+      <p class="total-result">Total loans: <b id="totalLoans">—</b></p>
+    </aside>
+    <main id="list"></main>
+  </div>
+
+  <div id="pageForm" class="hidden form-page">
+    <h1 id="formTitle">Create bank</h1>
+    <form id="bankForm">
+      <label>Name 
+        <input type="text" id="fName" placeholder="Text...">
+      </label>
+      <label>Number of clients 
+        <input type="number" id="fClients" value="0">
+      </label>
+      <label>Number of issued loans 
+        <input type="number" id="fLoans" value="0">
+      </label>
+      <button type="submit" class="btn-blue submit-btn" id="submitBtn">Submit</button>
+    </form>
+  </div>
+
+  <div class="alert hidden" id="alertBox">
+    <div><b>Oh snap!</b> Change a few things up and try submitting again. <span id="alertText"></span></div>
+    <span id="alertClose">×</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
