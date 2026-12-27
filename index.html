@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>My Bank App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-left">
+      <span class="logo">My Bank</span>
+      <div class="nav-tabs">
+        <a href="index.html" class="active">My Banks</a>
+        <a href="create.html">Create Bank</a>
+      </div>
+    </div>
+
+    <div class="search" id="searchBox">
+      <input type="text" id="searchInput" placeholder="Type something...">
+      <button class="btn-search" id="searchBtn">Search</button>
+      <button class="btn-clear" id="clearBtn">Clear</button>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <aside>
+      <h2>Manage banks</h2>
+      <div class="sort-control">
+        <span>Sort by the most clients</span>
+        <label class="switch">
+          <input type="checkbox" id="sortToggle">
+          <span class="slider"></span>
+        </label>
+      </div>
+      <hr>
+      <p class="count-title">Count total issued loans:</p>
+      <button class="btn-blue" id="countBtn">Count</button>
+      <p class="total-result">Total loans: <b id="totalLoans">—</b></p>
+    </aside>
+    <main id="list"></main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

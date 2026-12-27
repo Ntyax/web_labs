@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Create bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="create">
+
+  <nav>
+    <div class="nav-left">
+      <span class="logo">My Bank</span>
+      <div class="nav-tabs">
+        <a href="index.html">My Banks</a>
+        <a href="create.html" class="active">Create Bank</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="form-page">
+    <h1>Create bank</h1>
+    <form id="bankForm" novalidate>
+      <label>Name
+        <input type="text" id="fName" placeholder="Text..."
+               required minlength="2" maxlength="50"
+               pattern="[A-Za-zА-Яа-яІіЇїЄєҐґ0-9 .'\-]+"
+               title="Only letters, digits and spaces">
+      </label>
+      <label>Number of clients
+        <input type="number" id="fClients" required min="1" step="1" placeholder="1 or more">
+      </label>
+      <label>Number of issued loans
+        <input type="number" id="fLoans" required min="1" step="1" placeholder="1 or more">
+      </label>
+      <button type="submit" class="btn-blue submit-btn">Submit</button>
+    </form>
+  </div>
+
+  <div class="modal-bg hidden" id="modal">
+    <div class="modal" id="modalBox">
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+      <button class="btn-blue" id="modalClose">OK</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="form.js"></script>
+</body>
+</html>
